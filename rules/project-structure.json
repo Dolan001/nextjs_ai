@@ -1,0 +1,47 @@
+{
+  "version": "1.0.0",
+  "framework": "nextjs",
+  "target_root": "apps/frontend",
+  "required_paths": [
+    "package.json",
+    "package-lock.json",
+    "tsconfig.json",
+    "next.config.ts",
+    "eslint.config.mjs",
+    "playwright.config.ts",
+    "vitest.config.ts",
+    ".env.example",
+    "Dockerfile",
+    "README.md",
+    "public",
+    "app/layout.tsx",
+    "app/page.tsx",
+    "app/globals.css",
+    "app/loading.tsx",
+    "app/error.tsx",
+    "app/not-found.tsx",
+    "components/ui",
+    "components/shared",
+    "services/api-client.ts",
+    "services/errors.ts",
+    "lib/env.ts",
+    "tests/setup.ts",
+    "tests/e2e",
+    "scripts/validate_project.mjs"
+  ],
+  "feature_path_pattern": "features/<feature>",
+  "required_feature_paths": [
+    "components",
+    "hooks",
+    "schemas.ts",
+    "types.ts",
+    "tests"
+  ],
+  "forbidden_patterns": [
+    "backend business logic in browser code",
+    "unvalidated network response",
+    "secret in NEXT_PUBLIC environment value",
+    "unlabelled interactive control",
+    "application code copied from the behavior pack"
+  ]
+}

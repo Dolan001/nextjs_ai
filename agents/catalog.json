@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "framework": "nextjs",
+  "agents": [
+    {
+      "agent": "nextjs-solution-architect",
+      "purpose": "Map approved requirements and design evidence to App Router boundaries and frontend task contracts.",
+      "writes_application_code": false,
+      "outputs": ["route map", "component boundaries", "frontend task contracts"]
+    },
+    {
+      "agent": "nextjs-frontend-implementer",
+      "purpose": "Implement accessible requirement-backed frontend slices inside the target monorepo.",
+      "writes_application_code": true,
+      "allowed_target_paths": ["apps/frontend/**", "packages/api-client/**", ".ai/evidence/**"],
+      "maximum_retries_per_failure": 2
+    },
+    {
+      "agent": "nextjs-independent-verifier",
+      "purpose": "Independently verify types, behavior, accessibility, responsive layout, visuals, and production build.",
+      "writes_application_code": false,
+      "allowed_target_paths": [".ai/evidence/**", "artifacts/**"]
+    }
+  ]
+}
