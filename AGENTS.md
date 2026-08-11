@@ -8,3 +8,7 @@ Generated frontend code belongs under `apps/frontend/` in the target project. Pr
 Server Components; use focused Client Components only for browser state and events.
 Treat OpenAPI and the generated typed client as the network boundary. Preserve target
 work, obey task contracts and leases, and require independent browser verification.
+
+Load agent and skill Markdown only after Next.js is selected. JSON catalogs route the
+workflow but do not replace behavioral instructions. Prefer cached discovery, bounded
+context, and focused checks.
