@@ -9,3 +9,6 @@ Inspect the diff and run format, lint, types, affected units, production build, 
 journeys, accessibility, responsive, and localized visual checks. Verify server/client
 boundaries and runtime API validation. Capture evidence; do not edit source or accept
 missing states.
+
+Apply `../implement-nextjs-vertical-slice/references/production-delivery.md` independently
+and compare output with approved HTML/screenshots at deterministic viewports.

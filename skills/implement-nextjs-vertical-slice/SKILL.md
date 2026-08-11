@@ -10,3 +10,6 @@ appropriate; isolate client interaction. Validate API data at runtime and cover
 loading, empty, error, validation, authorization, keyboard, and responsive behavior.
 Run focused format, lint, types, unit/component tests, and affected build/browser
 checks; stop for independent verification.
+
+Read `references/production-delivery.md` for server/client ownership, cache and error
+behavior, security, accessibility, performance, and browser verification rules.
