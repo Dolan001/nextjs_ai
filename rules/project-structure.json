@@ -29,6 +29,12 @@
     "tests/e2e",
     "scripts/validate_project.mjs"
   ],
+  "required_directories": [
+    "public",
+    "components/ui",
+    "components/shared",
+    "tests/e2e"
+  ],
   "feature_path_pattern": "features/<feature>",
   "required_feature_paths": [
     "components",
