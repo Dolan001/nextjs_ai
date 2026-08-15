@@ -6,6 +6,7 @@
     {"name": "inspect-nextjs-target", "path": "skills/inspect-nextjs-target/SKILL.md"},
     {"name": "create-nextjs-monorepo-frontend", "path": "skills/create-nextjs-monorepo-frontend/SKILL.md"},
     {"name": "implement-nextjs-vertical-slice", "path": "skills/implement-nextjs-vertical-slice/SKILL.md"},
+    {"name": "implement-nextjs-realtime", "path": "skills/implement-nextjs-realtime/SKILL.md"},
     {"name": "verify-nextjs-delivery", "path": "skills/verify-nextjs-delivery/SKILL.md"}
   ]
 }

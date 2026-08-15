@@ -63,6 +63,9 @@ Ownership:
 - `lib`: framework-neutral utilities and validated environment access.
 - shared API types/client are generated under target `packages/` when the monorepo
   contract requires cross-app reuse.
+- Realtime features activate one client-only typed `lib/realtime` service plus unit/browser tests.
+  It owns lifecycle, backoff, cursor resync, gap detection, deduplication, bounded queues, and
+  degraded state without constructing sockets during server rendering.
 
 Generation order:
 

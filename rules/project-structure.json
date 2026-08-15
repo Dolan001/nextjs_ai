@@ -35,6 +35,21 @@
     "components/shared",
     "tests/e2e"
   ],
+  "conditional_path_groups": [
+    {
+      "name": "realtime",
+      "trigger_globs": ["lib/realtime/client.ts", "features/*/hooks/useRealtime.ts"],
+      "required_paths": ["lib/realtime/client.ts", "lib/realtime/events.ts", "lib/realtime/state.ts", "lib/realtime/client.test.ts", "tests/e2e/realtime.spec.ts"],
+      "required_directories": [],
+      "required_source_patterns": [
+        {"id": "realtime-websocket-client", "globs": ["lib/realtime/client.ts"], "pattern": "WebSocket", "ignore_case": false, "message": "Next.js realtime requires a centralized client-only WebSocket service."},
+        {"id": "realtime-environment", "globs": [".env.example"], "pattern": "^NEXT_PUBLIC_REALTIME_WS_URL=", "ignore_case": false, "message": "The example environment must declare the public realtime endpoint."}
+      ]
+    }
+  ],
+  "source_rules": [
+    {"id": "no-reusable-token-in-websocket-url", "globs": ["app/**/*.ts", "app/**/*.tsx", "features/**/*.ts", "features/**/*.tsx", "lib/**/*.ts"], "pattern": "(?:access_?token|jwt|bearer)=", "ignore_case": true, "scan_strings": true, "message": "Do not place reusable credentials in WebSocket URLs."}
+  ],
   "feature_path_pattern": "features/<feature>",
   "required_feature_paths": [
     "components",
