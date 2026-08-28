@@ -10,5 +10,11 @@ journeys, accessibility, responsive, and localized visual checks. Verify server/
 boundaries and runtime API validation. Capture evidence; do not edit source or accept
 missing states.
 
+Reuse a passing shared full-matrix report only when its revision and workspace inputs
+still match, then run focused changed-slice checks. Do not rerun the entire browser and
+integration matrix per feature. For design fidelity, act independently from the
+resolver and write the final `verification.json`; never let resolver comparison
+evidence self-approve a repair.
+
 Apply `../implement-nextjs-vertical-slice/references/production-delivery.md` independently
 and compare output with approved HTML/screenshots at deterministic viewports.
