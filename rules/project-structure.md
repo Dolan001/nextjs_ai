@@ -67,6 +67,20 @@ Ownership:
   It owns lifecycle, backoff, cursor resync, gap detection, deduplication, bounded queues, and
   degraded state without constructing sockets during server rendering.
 
+Naming and growth rules:
+
+- Create a feature/route map from PRD journeys, screens, entities, and API resources. Preserve clear
+  PRD product terms; for unnamed capabilities use familiar names such as `authentication`,
+  `accounts`, `notifications`, `articles`, `tasks`, `webhooks`, or `chat`.
+- Do not invent `identity`, `work`, `operations`, `data-management`, `management`, or
+  `collaboration` features unless the PRD intentionally uses that term.
+- Use kebab-case feature and URL segments. Name components, hooks, server actions, and adapters by
+  resource/use case. A route `page.tsx` composes a screen and owns route concerns; it must not become
+  the feature implementation.
+- Split feature components, hooks, schemas, API adapters, state, and tests by responsibility. Keep
+  feature source files at most 250 lines while preserving server/client boundaries, cache behavior,
+  accessibility, and focused tests.
+
 Generation order:
 
 1. Inspect the installed/current Next.js documentation and resolve supported Node,
@@ -74,7 +88,7 @@ Generation order:
 2. Create strict configuration, environment validation, root route boundaries,
    security headers, dependency lock, and test foundations.
 3. Convert approved HTML/design evidence into semantic route/feature boundaries.
-4. Generate only requirement-backed features.
+4. Produce the PRD-to-feature/route map, then generate only requirement-backed features.
 5. Connect the generated typed API client and runtime-validate responses.
 6. Add unit, live integration, accessibility, responsive, and visual tests.
 7. Add target-owned Docker and CI after the production build passes.

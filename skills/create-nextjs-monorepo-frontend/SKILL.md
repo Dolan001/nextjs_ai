@@ -9,6 +9,8 @@ Generate only declared structure paths. Resolve supported versions, enable stric
 TypeScript, establish App Router layouts, error/loading boundaries, styling, runtime
 API validation, testing, environment validation, and health/build checks. Keep server
 components by default and add client boundaries only for interaction requirements.
+First emit the PRD-to-feature/route map. Use explicit product nouns or justified familiar
+capability names, then scaffold responsibility-named components, hooks, actions, adapters, and tests.
 
 Read `../../rules/project-structure.md` and
 `../implement-nextjs-vertical-slice/references/production-delivery.md` before choosing

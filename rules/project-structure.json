@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "framework": "nextjs",
   "target_root": "apps/frontend",
   "required_paths": [
@@ -51,6 +51,16 @@
     {"id": "no-reusable-token-in-websocket-url", "globs": ["app/**/*.ts", "app/**/*.tsx", "features/**/*.ts", "features/**/*.tsx", "lib/**/*.ts"], "pattern": "(?:access_?token|jwt|bearer)=", "ignore_case": true, "scan_strings": true, "message": "Do not place reusable credentials in WebSocket URLs."}
   ],
   "feature_path_pattern": "features/<feature>",
+  "module_path_pattern": "features/<module>",
+  "module_naming": {
+    "style": "kebab-case",
+    "ambiguous_names": ["identity", "work", "operations", "data-management", "management", "collaboration"],
+    "familiar_fallback_names": ["accounts", "authentication", "users", "notifications", "articles", "blog", "posts", "tasks", "todos", "webhooks", "chat", "files", "attachments", "payments", "orders", "products", "reports"],
+    "responsibility_packages": [],
+    "max_lines": [
+      {"globs": ["*.tsx", "components/*.tsx", "hooks/*.ts", "hooks/*.tsx", "api/*.ts"], "maximum": 250}
+    ]
+  },
   "required_feature_paths": [
     "components",
     "hooks",
