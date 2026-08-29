@@ -70,7 +70,7 @@ Ownership:
 Naming and growth rules:
 
 - Create a feature/route map from PRD journeys, screens, entities, and API resources. Preserve clear
-  PRD product terms; for unnamed capabilities use familiar names such as `authentication`,
+  PRD product terms; for unnamed capabilities use familiar names such as `authentications`,
   `accounts`, `notifications`, `articles`, `tasks`, `webhooks`, or `chat`.
 - Do not invent `identity`, `work`, `operations`, `data-management`, `management`, or
   `collaboration` features unless the PRD intentionally uses that term.
