@@ -9,6 +9,11 @@ Inspect the diff and run format, lint, types, affected units, production build, 
 journeys, accessibility, responsive, and localized visual checks. Verify server/client
 boundaries and runtime API validation. Capture evidence; do not edit source or accept
 missing states.
+Start the verified backend and disposable PostgreSQL environment, seed the declared deterministic
+dataset, and exercise the generated client through real HTTP. Require authenticated success,
+negative, authorization, persistence round-trip, error mapping, and cleanup. Record current backend
+evidence and OpenAPI hashes in `.ai/evidence/client-integration/frontend.json`. Fixtures cannot pass
+this integration check.
 Independently validate feature/route names against the PRD/fallback policy, responsibility-based
 filenames, compositional pages, cohesive server/client ownership, and the 250-line split limit.
 
